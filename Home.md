@@ -7,6 +7,16 @@ CTyp 是一个用于提供 Typst 中文排版支持的包。
 > 由于 Typst 的中文排版支持仍不完善，该包只能提供非语言级的排版支持。
 > 并不保证能够实现所有中文排版需求。
 
+# 安装
+
+目前包没有提交到 Typst Universe 中，需要在本地安装使用。
+
+1. 在本地 `{local-dir}/typst/packages/local` 文件夹中创建子目录 `ctype/0.1.0`。根据系统不同，`local-dir` 可能是
+   - Linux: `$XDG_DATA_HOME` 或 `~/.local/share`
+   - macOS: `~/Library/Application Support`
+   - Windows: `%APPDATA%`
+2. 将本仓库内容放在上述子目录中
+
 # 快速开始
 
 通过以下代码快速使用 CTyp 包的设置：
