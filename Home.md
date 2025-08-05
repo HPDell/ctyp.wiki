@@ -26,6 +26,16 @@ CTyp 是一个用于提供 Typst 中文排版支持的包。
 > [!NOTE]
 > 变量名 `ctypset` 和 `cjk` 可以自行设置，无需使用文档中的名字。
 
+如果在 Typst Web App 环境中，可以直接使用 Noto CJK 字体系列。
+
+```typ
+#import "@preview/ctyp:0.1.0": ctyp
+#let (ctypset, cjk) = ctyp(
+  fontset-cjk: "noto"
+)
+#show: ctypset
+```
+
 # 本地安装
 
 除了使用 Typst Universe 提交的版本之外，还可以在本地安装最新开发版。
